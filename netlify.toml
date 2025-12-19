@@ -1,0 +1,12 @@
+[build]
+  # This is the directory to publish after a build. Netlify will publish this directory to its CDN.
+  publish = "."
+
+[build.environment]
+  # You can set environment variables here if needed, but for this project, we are not using them.
+
+# The following is a redirect rule to handle the single-page application nature of the site.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
